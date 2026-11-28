@@ -31,6 +31,9 @@ Explore the portfolio
 - **Email:** ch.kapsalis@outlook.com
 - **LinkedIn:** https://linkedin.com/in/christoforos-kapsalis
 - **GitHub:** https://github.com/C-Kapsalis
+- **Medium:** https://medium.com/@c_kapsalis_tech
+- **HackerNoon:** https://hackernoon.com/u/c_kapsalis_tech
+- **X:** https://x.com/c_kapsalis_tech
 
 .. toctree::
    :hidden:
