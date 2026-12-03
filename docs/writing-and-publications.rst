@@ -21,6 +21,18 @@ Technical writing and documentation
    page as a view of that model for a given audience and task, and uses Git
    history and AI agents to flag drift for human editorial review.
 
+Business Intelligence Practice
+------------------------------
+
+`I Built an Open-Source Toolkit for Safer, More Reproducible AI-Assisted Power BI Development <https://hackernoon.com/i-built-an-open-source-toolkit-for-safer-more-reproducible-ai-assisted-power-bi-development>`_
+   *HackerNoon* · 3 December 2026 · Opinion and guide
+
+   swift-pbi is an open-source toolkit that lets business teams prototype Power BI 
+   semantic models in conversation. I install it in Claude Code, turn a 
+   monthly-active-customers request into a validated PBIP model and hand-off document 
+   in four prompts, then break the model the way people do and show preflight diagnose 
+   and repair it with consent.
+
 Marketing strategy and analytics
 --------------------------------
 
