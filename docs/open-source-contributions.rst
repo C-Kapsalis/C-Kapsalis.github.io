@@ -1,9 +1,13 @@
 Open-source contributions
 =========================
 
-Most of this work came through Canonical's
+My open-source work falls into three parts: documentation I work on as a
+technical author at Canonical, the contributions I made before that through
+Canonical's
 `Open Documentation Academy <https://github.com/canonical/open-documentation-academy>`_,
-where Canonical's technical authors mentor newcomers through real
+and projects of my own that are on the way.
+
+In the Academy, Canonical's technical authors mentor newcomers through real
 documentation issues. I used it to learn and practise the craft on
 production documentation, with an experienced author reviewing every change.
 
@@ -14,6 +18,15 @@ production documentation, with an experienced author reviewing every change.
    * - Project
      - Contribution
      - Status
+   * - :ref:`Charmed MLflow documentation <oss-canonical-mlflow-audit>`
+     - A documentation audit, filed as issues
+     - Open issues, December 2026
+   * - :ref:`Charmed MLflow documentation <oss-canonical-tooling>`
+     - Moved the docs to canonical.com
+     - Merged, December 2026
+   * - :ref:`Charmed MLflow and Charmed Feast documentation <oss-canonical-tooling>`
+     - Upgraded the docs tooling to Sphinx Stack 3.0
+     - Merged
    * - :ref:`Ulwazi <oss-ulwazi>`
      - Designed and built the theme's "Get help" section
      - Merged, October 2026
@@ -26,6 +39,45 @@ production documentation, with an experienced author reviewing every change.
    * - :ref:`Diátaxis <oss-diataxis>`
      - Documentation typo fix
      - Merged, July 2026
+
+Technical author at Canonical
+-----------------------------
+
+I write and maintain documentation for Canonical's data processing and MLOps
+products. The repositories are public, so this work is open source too.
+
+.. _oss-canonical-tooling:
+
+Docs tooling: moving sets to the current stack and the new domain
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+`Pull request #564 <https://github.com/canonical/mlflow-operator/pull/564>`_ ·
+`Pull request #584 <https://github.com/canonical/mlflow-operator/pull/584>`_ ·
+`Pull request #130 <https://github.com/canonical/feast-operators/pull/130>`_
+
+I upgraded the Charmed MLflow and Charmed Feast documentation to Sphinx Stack
+3.0, Canonical's current documentation tooling, and moved the Charmed MLflow
+documentation to its new home on canonical.com. Readers of the old address
+are redirected to the new one.
+
+.. _oss-canonical-mlflow-audit:
+
+Charmed MLflow: an audit filed as issues the team can act on
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+`Issues I filed in canonical/mlflow-operator <https://github.com/canonical/mlflow-operator/issues?q=is%3Aissue+author%3AC-Kapsalis>`_
+
+I followed the Charmed MLflow documentation as a newcomer would, recorded
+where each path stopped, and checked the pages I couldn't run against the
+charm code. Each finding became an issue with the page, the lines, what was
+checked, and a test for when it's done, so the team can plan the work page
+by page.
+
+..
+   TO ADD after the next GitHub activity export, once titles and states are
+   confirmed: pull requests in charmed-kubeflow-documentation (#79, #82, #84,
+   #85, #89), spark-k8s-bundle, kserve-operators (#886), ulwazi (#254) and
+   canonical.com (#3182). Confirm the merge month of feast-operators #130.
 
 Canonical Open Documentation Academy
 ------------------------------------
@@ -134,3 +186,18 @@ A small fix to the documentation of the Diátaxis framework itself, the very
 framework I use to structure my own documentation. Modest in size, but it
 took me through the project's contribution workflow end to end and, more
 usefully, made me read the source material closely.
+
+Coming soon
+-----------
+
+Open-source marketing projects
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Open-source tools for marketing teams are in preparation. They'll be listed
+here when the first one is public.
+
+Computational poker
+~~~~~~~~~~~~~~~~~~~
+
+A computational poker project is in preparation. It'll be listed here when it
+is public.
