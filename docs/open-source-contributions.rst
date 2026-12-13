@@ -5,7 +5,7 @@ My open-source work falls into three parts: documentation I work on as a
 technical author at Canonical, the contributions I made before that through
 Canonical's
 `Open Documentation Academy <https://github.com/canonical/open-documentation-academy>`_,
-and projects of my own that are on the way.
+and other open-source projects I'm contributing to.
 
 In the Academy, Canonical's technical authors mentor newcomers through real
 documentation issues. I used it to learn and practise the craft on
@@ -19,13 +19,13 @@ production documentation, with an experienced author reviewing every change.
      - Contribution
      - Status
    * - :ref:`Charmed MLflow documentation <oss-canonical-mlflow-audit>`
-     - A documentation audit, filed as issues
+     - Created a framework for documentation audit taking into account the most important reader personas.
      - Open issues, December 2026
    * - :ref:`Charmed MLflow documentation <oss-canonical-tooling>`
-     - Moved the docs to canonical.com
+     - Migrated the docs from ``documentation.ubuntu.com`` to ``canonical.com``
      - Merged, December 2026
    * - :ref:`Charmed MLflow and Charmed Feast documentation <oss-canonical-tooling>`
-     - Upgraded the docs tooling to Sphinx Stack 3.0
+     - Upgraded the docs to the latest Sphinx Stack and Ulwazi theme
      - Merged
    * - :ref:`Ulwazi <oss-ulwazi>`
      - Designed and built the theme's "Get help" section
@@ -48,17 +48,19 @@ products. The repositories are public, so this work is open source too.
 
 .. _oss-canonical-tooling:
 
-Docs tooling: moving sets to the current stack and the new domain
+Docs tooling: the latest Sphinx Stack and Ulwazi, and a new domain
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 `Pull request #564 <https://github.com/canonical/mlflow-operator/pull/564>`_ ·
 `Pull request #584 <https://github.com/canonical/mlflow-operator/pull/584>`_ ·
 `Pull request #130 <https://github.com/canonical/feast-operators/pull/130>`_
 
-I upgraded the Charmed MLflow and Charmed Feast documentation to Sphinx Stack
-3.0, Canonical's current documentation tooling, and moved the Charmed MLflow
-documentation to its new home on canonical.com. Readers of the old address
-are redirected to the new one.
+I moved the Charmed MLflow and Charmed Feast documentation to the latest
+versions of Canonical's documentation tooling: the
+`Sphinx Stack <https://github.com/canonical/sphinx-stack>`__ (3.0, the newest
+release at the time) and the `Ulwazi <https://github.com/canonical/ulwazi>`__
+theme. I also moved the Charmed MLflow documentation to its new home on
+canonical.com. Readers of the old address are redirected to the new one.
 
 .. _oss-canonical-mlflow-audit:
 
@@ -67,17 +69,15 @@ Charmed MLflow: an audit filed as issues the team can act on
 
 `Issues I filed in canonical/mlflow-operator <https://github.com/canonical/mlflow-operator/issues?q=is%3Aissue+author%3AC-Kapsalis>`_
 
-I followed the Charmed MLflow documentation as a newcomer would, recorded
+I followed the Charmed MLflow documentation as each type of reader would, recorded
 where each path stopped, and checked the pages I couldn't run against the
 charm code. Each finding became an issue with the page, the lines, what was
 checked, and a test for when it's done, so the team can plan the work page
 by page.
 
-..
-   TO ADD after the next GitHub activity export, once titles and states are
-   confirmed: pull requests in charmed-kubeflow-documentation (#79, #82, #84,
-   #85, #89), spark-k8s-bundle, kserve-operators (#886), ulwazi (#254) and
-   canonical.com (#3182). Confirm the merge month of feast-operators #130.
+A short presentation of the framework, from my talk at the Documentation
+Community Hour on 8 January 2027:
+:download:`Be the reader: a framework for auditing documentation and proposing changes (PDF) <downloads/be-the-reader.pdf>`
 
 Canonical Open Documentation Academy
 ------------------------------------
